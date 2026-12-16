@@ -1,0 +1,156 @@
+:root {
+  color-scheme: light dark;
+  --background: #fff7ec;
+  --surface: #ffffff;
+  --border: rgba(20, 35, 63, 0.14);
+  --text: #14203f;
+  --muted: #535b78;
+  --accent: #b8500f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0e1530;
+    --surface: #1a2547;
+    --border: rgba(169, 180, 214, 0.2);
+    --text: #ffffff;
+    --muted: #b4bedd;
+    --accent: #ffc062;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.wrap {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.brand b {
+  color: var(--accent);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
+nav a {
+  padding: 0.5rem 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current] {
+  color: var(--accent);
+}
+
+nav a[aria-current] {
+  font-weight: 700;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+h1 {
+  margin: 2.5rem 0 0.25rem;
+  font-size: clamp(1.75rem, 6vw, 2.25rem);
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 0.875rem;
+}
+
+.updated,
+.site-footer {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.intro {
+  margin-top: 1.25rem;
+  font-size: 1.0625rem;
+}
+
+ul,
+ol {
+  padding-left: 1.375rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+li::marker {
+  color: var(--accent);
+}
+
+.links {
+  padding: 0;
+  list-style: none;
+}
+
+.links a {
+  display: block;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.5rem;
+}
