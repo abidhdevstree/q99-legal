@@ -1,3 +1,18 @@
+/* The app's fonts (SIL Open Font License 1.1). */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('fonts/BricolageGrotesque.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('fonts/Geist.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
   --background: #fff7ec;
@@ -52,7 +67,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--text);
-  font: 1rem/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font: 1rem/1.65 'Geist', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   overflow-wrap: break-word;
 }
 
@@ -77,11 +92,18 @@ body {
   padding-bottom: 0.75rem;
 }
 
+h1,
+h2,
+.brand {
+  font-family: 'Bricolage Grotesque', 'Geist', system-ui, sans-serif;
+}
+
 .brand {
   font-size: 1.25rem;
   font-weight: 800;
 }
 
+.accent,
 .brand b {
   color: var(--accent);
 }
@@ -96,9 +118,15 @@ a:focus-visible {
 }
 
 h1 {
-  margin: 2.5rem 0 0.25rem;
+  margin: 1.25rem 0 0.25rem;
   font-size: clamp(1.75rem, 6vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
   line-height: 1.2;
+}
+
+:root[data-app] h1 {
+  margin-top: 0.5rem;
 }
 
 h2 {
