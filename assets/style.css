@@ -19,6 +19,31 @@
   }
 }
 
+/* Inside the app: the theme chosen there, and no site menu. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: #fff7ec;
+  --surface: #ffffff;
+  --border: rgba(20, 35, 63, 0.14);
+  --text: #14203f;
+  --muted: #535b78;
+  --accent: #b8500f;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0e1530;
+  --surface: #1a2547;
+  --border: rgba(169, 180, 214, 0.2);
+  --text: #ffffff;
+  --muted: #b4bedd;
+  --accent: #ffc062;
+}
+
+:root[data-app] .site-header {
+  display: none;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -59,28 +84,6 @@ body {
 
 .brand b {
   color: var(--accent);
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.25rem;
-}
-
-nav a {
-  padding: 0.5rem 0;
-  color: var(--muted);
-  font-size: 0.9375rem;
-  text-decoration: none;
-}
-
-nav a:hover,
-nav a[aria-current] {
-  color: var(--accent);
-}
-
-nav a[aria-current] {
-  font-weight: 700;
 }
 
 a {
